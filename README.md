@@ -79,6 +79,7 @@ developer = {
 | NDG Linux Unhatched | Cisco Networking Academy |
 | NDG Linux Essentials | Cisco Networking Academy |
 | CCNA: Introducción a las redes | Cisco Networking Academy |
+| AWS Academy Graduate - Cloud Foundations - Training Badge | AWS Training and Certification |
 
 ---
 
