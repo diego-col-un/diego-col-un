@@ -30,7 +30,7 @@ developer = {
     "focus":          ["Backend", "DevOps", "Microservicios", "APIs REST"],
     "stack":          ["Python", "PHP", "Laravel", "Flask", "Node.js"],
     "databases":      ["MySQL", "MongoDB", "SQLite", "Firebase"],
-    "certifications": ["NDG Linux Unhatched", "NDG Linux Essentials", "CCNA: Introducción a las redes"],
+    "certifications": ["NDG Linux Unhatched", "NDG Linux Essentials", "CCNA: Introducción a las redes", "AWS Academy Graduate - Cloud Foundations - Training Badge"],
     "linkedin":       "linkedin.com/in/diego-fernando-aristizabal",
 }
 ```
