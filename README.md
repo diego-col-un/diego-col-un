@@ -41,10 +41,10 @@ developer = {
 
 | Lenguaje | Uso | % |
 |---|---|---|
-| Python | `█████░░░░░░░░░░░░░░░` | 24% |
-| HTML | `█████░░░░░░░░░░░░░░░` | 24% |
-| JavaScript | `███░░░░░░░░░░░░░░░░░` | 14% |
-| Java | `███░░░░░░░░░░░░░░░░░` | 14% |
+| Python | `█████░░░░░░░░░░░░░░░` | 23% |
+| HTML | `█████░░░░░░░░░░░░░░░` | 23% |
+| JavaScript | `███░░░░░░░░░░░░░░░░░` | 17% |
+| Java | `███░░░░░░░░░░░░░░░░░` | 13% |
 | Blade | `██░░░░░░░░░░░░░░░░░░` | 10% |
 
 ---
@@ -64,11 +64,11 @@ developer = {
 
 | Repo | Descripción | Lenguaje | Stars |
 |---|---|---|---|
+| [manieje-web](https://github.com/diego-col-un/manieje-web) | Sin descripción | JavaScript | 0 |
 | [YaCarroPredict-ProyectoCLD](https://github.com/diego-col-un/YaCarroPredict-ProyectoCLD) | Sin descripción | Jupyter Notebook | 1 |
 | [RAG-Constitucionalidad](https://github.com/diego-col-un/RAG-Constitucionalidad) | Sin descripción | Python | 0 |
 | [diego-col-un](https://github.com/diego-col-un/diego-col-un) | Sin descripción | Python | 0 |
 | [03_proyecto_asistencia_qr](https://github.com/diego-col-un/03_proyecto_asistencia_qr) | Sin descripción | Python | 0 |
-| [resumen-pdf](https://github.com/diego-col-un/resumen-pdf) | Sin descripción | Python | 0 |
 
 ---
 
@@ -96,7 +96,7 @@ developer = {
 
 [![LinkedIn](https://img.shields.io/badge/Conectemos%20en%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diego-fernando-aristizabal/)
 
-<sub>Actualizado automáticamente el 16/12/2026 10:47 UTC</sub>
+<sub>Actualizado automáticamente el 17/12/2026 04:15 UTC</sub>
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=534AB7&height=80&section=footer)
 
