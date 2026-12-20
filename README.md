@@ -41,9 +41,9 @@ developer = {
 
 | Lenguaje | Uso | % |
 |---|---|---|
+| HTML | `█████░░░░░░░░░░░░░░░` | 26% |
 | Python | `█████░░░░░░░░░░░░░░░` | 23% |
-| HTML | `█████░░░░░░░░░░░░░░░` | 23% |
-| JavaScript | `███░░░░░░░░░░░░░░░░░` | 17% |
+| JavaScript | `███░░░░░░░░░░░░░░░░░` | 16% |
 | Java | `███░░░░░░░░░░░░░░░░░` | 13% |
 | Blade | `██░░░░░░░░░░░░░░░░░░` | 10% |
 
@@ -64,11 +64,11 @@ developer = {
 
 | Repo | Descripción | Lenguaje | Stars |
 |---|---|---|---|
+| [ZafiroPerfumesStore](https://github.com/diego-col-un/ZafiroPerfumesStore) | Sin descripción | HTML | 0 |
 | [manieje-web](https://github.com/diego-col-un/manieje-web) | Sin descripción | JavaScript | 0 |
 | [YaCarroPredict-ProyectoCLD](https://github.com/diego-col-un/YaCarroPredict-ProyectoCLD) | Sin descripción | Jupyter Notebook | 1 |
 | [RAG-Constitucionalidad](https://github.com/diego-col-un/RAG-Constitucionalidad) | Sin descripción | Python | 0 |
 | [diego-col-un](https://github.com/diego-col-un/diego-col-un) | Sin descripción | Python | 0 |
-| [03_proyecto_asistencia_qr](https://github.com/diego-col-un/03_proyecto_asistencia_qr) | Sin descripción | Python | 0 |
 
 ---
 
@@ -96,7 +96,7 @@ developer = {
 
 [![LinkedIn](https://img.shields.io/badge/Conectemos%20en%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diego-fernando-aristizabal/)
 
-<sub>Actualizado automáticamente el 19/12/2026 03:30 UTC</sub>
+<sub>Actualizado automáticamente el 20/12/2026 03:11 UTC</sub>
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=534AB7&height=80&section=footer)
 
